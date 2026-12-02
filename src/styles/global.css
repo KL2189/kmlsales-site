@@ -578,3 +578,8 @@ body { font-size: 18px; line-height: 1.7; letter-spacing: .003em; }
 .foot-form .form-status { font-size: .88rem; }
 .check { display: flex; gap: 12px; align-items: flex-start; font-weight: 500 !important; cursor: pointer; color: #d9d9d9; }
 .check input { width: 18px !important; min-height: 18px !important; height: 18px; margin-top: 4px; accent-color: #fff; padding: 0 !important; }
+
+/* Dec 2026: more room between headline lines. The serif face crowded its descenders into the next line at 1.08. */
+.display { line-height: 1.2; }
+.page-hero .display { padding-bottom: .12em; }
+@media (max-width: 600px) { .page-hero .display { line-height: 1.22; } }
