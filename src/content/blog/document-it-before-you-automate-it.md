@@ -69,4 +69,4 @@ Then draw the tree, and mark which steps software should handle.
 
 That one page will tell you more about where AI belongs in your sales process than any vendor demo.
 
-If you want help drawing it, [that's what the first call is for](/contact).
+If you want help drawing it, [that's what the first call is for](https://app.reclaim.ai/m/keith-breeze-chat/flexible).
