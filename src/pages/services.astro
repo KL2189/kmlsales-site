@@ -7,18 +7,20 @@ const faqs = [
   { q: 'We only have a few reps. Is this too early?', a: 'Small teams are the cheapest place to start. Every rep you hire after the playbook is written ramps on it, and nobody has to unlearn the old way.' },
   { q: 'Do you only build automation?', a: 'No. Targeting and messaging come first, because automation sends a weak pitch faster. The build follows once the playbook books meetings.' },
   { q: 'How is this different from buying another automation tool?', a: 'An AI tool runs whatever steps you give it. The map decides which steps it should run, so the tool actually gets used.' },
-  { q: 'What if we don’t have a RevOps team?', a: 'Keith designs the process first. If you don’t have RevOps, he can also build what that design specifies, for a fixed fee. If you do have RevOps, they can implement the design.' },
+  { q: 'Why a monthly retainer?', a: 'Your team keeps changing after setup, so the process has to change with it. Each month Keith reviews the numbers and fixes what slipped, before it costs you meetings.' },
+  { q: 'What if we don’t have a RevOps team?', a: 'Keith builds what the design specifies during setup, then keeps it running on the retainer. If you have RevOps, they can build from his spec.' },
   { q: 'Who is this for?', a: 'Series A to C SaaS teams growing an SDR team or switching on an AI SDR. If you want someone to send cold email for you, an agency is a better fit.' },
   { q: 'Do I need to know what I want before we talk?', a: 'No. The first call finds the one workflow worth fixing first.' },
-  { q: 'How is pricing set?', a: 'Each engagement is scoped and priced after the first call, before any work starts. Ongoing support after launch is priced on its own.' },
+  { q: 'How is pricing set?', a: 'Setup is a one-time fee, scoped on the first call before any work starts. The retainer is a flat monthly fee with a three-month minimum, then month to month.' },
+  { q: 'What if we want to stop?', a: 'After the first three months, you can stop any month. You keep everything that was built.' },
 ];
 ---
-<Base title="Services" description="SDR operations design for Series A to C B2B SaaS. KML designs how a lead goes from first touch to a booked AE meeting, and can build what the design specifies for a fixed fee if you don’t have RevOps.">
+<Base title="Services" description="SDR operations for Series A to C B2B SaaS. KML sets up how a lead goes from first touch to a booked AE meeting, then keeps it working every month as your team grows.">
   <section class="page-hero grain band-black">
     <div class="hero-bg" aria-hidden="true"></div>
     <div class="wrap load-in">
-      <h1 class="display">Set up the SDR team and the systems it runs on.</h1>
-      <p class="lede">Keith designs how a lead goes from first touch to a booked meeting, including the CRM rules and one pipeline report. If you don’t have a RevOps team, he can also build what that design specifies, for a fixed fee.</p>
+      <h1 class="display">Set it up once. Keep it working every month.</h1>
+      <p class="lede">In month one, Keith designs how a lead goes from first touch to a booked AE meeting and builds it in your tools. After that, he runs the reviews and fixes that keep it working as your team grows.</p>
       <div class="cta-row" style="margin-top:36px">
         <a class="btn btn-signal" href={SITE.bookingUrl} target="_blank" rel="noopener" data-cta="services-hero">Book a 30-minute call</a>
       </div>
@@ -28,6 +30,7 @@ const faqs = [
   {services.map((s, i) => (
     <section class={`band ${['band-white', 'band-graphite', 'band-light', 'band-black'][i % 4]}`} id={s.slug}>
       {s.slug === 'sales-coaching' && <span id="sdr-coaching" aria-hidden="true"></span>}
+      {s.slug === 'outbound-system' && <span id="automation-build" aria-hidden="true"></span>}
       <div class="wrap svc svc-page">
         <div>
           <p class="svc-tag">{s.tag}</p>

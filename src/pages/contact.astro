@@ -27,7 +27,7 @@ import { SITE } from '../config';
   </section>
   <script is:inline>
     (function () {
-      var map = { 'process-map': 'Workflow map and build', 'automation-build': 'AI workflow build', 'outbound-system': 'Building or rebuilding outbound', 'sales-coaching': 'Sales leadership coaching', 'sdr-coaching': 'Sales leadership coaching' };
+      var map = { 'process-map': 'Setup', 'automation-build': 'SDR operations retainer', 'outbound-system': 'SDR operations retainer', 'sales-coaching': 'Growth retainer', 'sdr-coaching': 'Growth retainer' };
       var s = new URLSearchParams(location.search).get('service'); var el = document.getElementById('f-svc');
       if (s && map[s] && el) el.value = map[s];
     })();
