@@ -12,7 +12,7 @@ const mess = [
   { t: 'Buyer goes cold', x: 72, y: 200, r: 68 },
   { t: 'Fire drill at QBR', x: 14, y: 300, r: -13 },
 ];
-const clean = ['A lead comes in', 'The workflow routes and drafts it', 'A rep approves and books'];
+const clean = ['A lead comes in', 'The system routes and drafts it', 'A rep approves and books'];
 ---
 <section class="band pile-section" id="without-a-system" aria-labelledby="pile-title">
   <div class="wrap">
@@ -27,7 +27,7 @@ const clean = ['A lead comes in', 'The workflow routes and drafts it', 'A rep ap
         </ol>
       </div>
       <div class="pile-side pile-clean">
-        <h3>With a written workflow</h3>
+        <h3>With a written process</h3>
         <ol class="clean-stack" aria-label="Steps with a written workflow">
           {clean.map((c, i) => <li class="pill" style={`--i:${i}`}><span class="pill-n">{i + 1}</span>{c}</li>)}
         </ol>
