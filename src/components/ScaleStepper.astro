@@ -8,8 +8,8 @@ const scatter = Array.from({ length: 30 }, () => {
 });
 const grid = Array.from({ length: 30 }, (_, i) => ({ x: 39 + (i % 10) * 31.3, y: 112 + Math.floor(i / 10) * 44 }));
 const steps = [
-  { n: 3, memory: 'The founder answers every question, and it works.', base: 'The playbook gets written while the team is small enough to test it.' },
-  { n: 8, memory: 'Reps start asking each other instead. Three versions of the pitch go out the same week.', base: 'New reps ramp on the written playbook, and the founder stops being the help desk.' },
+  { n: 3, memory: 'The founder answers every question, and it works.', base: 'The system is built while the team is small enough to test it.' },
+  { n: 8, memory: 'Reps start asking each other instead. Three versions of the pitch go out the same week.', base: 'New reps ramp on the built system, and the founder stops being the help desk.' },
   { n: 15, memory: 'Leads sit untouched while reps sort out who owns them. Your AI SDR copies whichever version it finds.', base: 'Routing rules assign every lead, and AI drafts from the same messaging reps use.' },
   { n: 30, memory: 'Pipeline misses, and nobody can say which step broke. Fixing it now means retraining everyone.', base: 'The weekly report shows which number to fix. Rep 30 runs the same process as rep 3.' },
 ];
@@ -40,7 +40,7 @@ const steps = [
           <p class="scale-label">Built on a foundation</p>
           <svg viewBox="0 0 360 240" aria-hidden="true">
             <rect class="pb" x="30" y="30" width="300" height="34" rx="8" />
-            <text class="pb-t" x="180" y="52" text-anchor="middle">Written playbook + the systems that run it</text>
+            <text class="pb-t" x="180" y="52" text-anchor="middle">The built system that runs the process</text>
             {grid.map((d, i) => <line class="feed" x1={d.x} y1="64" x2={d.x} y2={d.y - 6} data-k={i + 1} />)}
             {grid.map((d, i) => <circle class="rep" cx={d.x} cy={d.y} r="5" data-k={i + 1} />)}
           </svg>
