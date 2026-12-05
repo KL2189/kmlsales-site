@@ -19,10 +19,10 @@ export const services = [
     slug: 'outbound-system',
     tag: 'Every month',
     name: 'Revenue systems retainer',
-    short: 'Keith keeps the process working as your team grows, so every new rep and tool follows it from day one.',
+    short: 'We keep the process working as your team grows, so every new rep and tool follows it from day one.',
     problem: 'Your process works the week it launches. Then new reps start, and your AI tools pick up habits nobody approved.',
     outcomes: [
-      'Each week Keith reads your pipeline, finds where leads stall, and changes that step in your tools',
+      'Each week we read your pipeline, find where leads stall, and change that step in your tools',
       'Sequences and lead routing fixed as soon as a number slips',
       'Messaging and AI workflow rules updated in your tools as you learn what books meetings',
       'A one-page monthly change log for your CEO on what changed in the system',
