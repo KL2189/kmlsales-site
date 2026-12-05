@@ -59,4 +59,4 @@ Whoever moves it should write down why.
 
 > Put a human exactly where a human earns their keep, and let software handle the rest.
 
-If you want a second set of eyes on where your line sits today, [book a call](https://app.reclaim.ai/m/keith-breeze-chat/flexible) and bring one workflow.
+If you want a second set of eyes on where your line sits today, [book a call](https://app.reclaim.ai/m/keith-breeze-chat/flexible) and bring one process.

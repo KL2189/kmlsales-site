@@ -7,7 +7,7 @@ readMinutes: 4
 
 Every sales leader I talk to has the same mandate right now: get AI into the sales process. Usually by next quarter.
 
-So they buy an AI SDR or a research agent.
+So they buy an AI outbound tool or a research agent.
 
 Six weeks later, reps have gone back to their own habits, and someone asks whether the tool was a waste of money.
 
@@ -61,7 +61,7 @@ Adoption goes up too. Reps trust a system when they can see the rules it follows
 
 ## Where to start
 
-Pick one workflow that eats your team's week. Inbound lead handling is usually the best candidate because it's frequent, measurable, and close to pipeline.
+Pick one process that eats your team's week. Inbound lead handling is usually the best candidate because it's frequent, measurable, and close to pipeline.
 
 Sit with two reps and write down every step and every exception.
 
