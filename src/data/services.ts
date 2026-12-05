@@ -10,7 +10,7 @@ export const services = [
     outcomes: [
       'A process map from first touch to booked meeting, with a person responsible for each step',
       'The rules built in your CRM and sequencing tools. A build spec is available on request if your RevOps person wants to build it',
-      'Your target market and messaging loaded into your tools, including the rules your AI SDR follows',
+      'Your target market and messaging loaded into your tools, including the AI workflow rules',
       'One weekly pipeline report that shows which number to fix',
     ],
     how: 'A one-time fee, scoped on the first call before any work starts.',
@@ -20,11 +20,11 @@ export const services = [
     tag: 'Every month',
     name: 'Revenue systems retainer',
     short: 'Keith keeps the process working as your team grows, so every new rep and tool follows it from day one.',
-    problem: 'Your process works the week it launches. Then new reps start, and your AI SDR picks up habits nobody approved.',
+    problem: 'Your process works the week it launches. Then new reps start, and your AI tools pick up habits nobody approved.',
     outcomes: [
       'Each week Keith reads your pipeline, finds where leads stall, and changes that step in your tools',
       'Sequences and lead routing fixed as soon as a number slips',
-      'Messaging and AI SDR rules updated in your tools as you learn what books meetings',
+      'Messaging and AI workflow rules updated in your tools as you learn what books meetings',
       'A one-page monthly change log for your CEO on what changed in the system',
     ],
     how: 'A flat monthly fee. Three-month minimum, then month to month. Fits teams with one to three SDRs.',
