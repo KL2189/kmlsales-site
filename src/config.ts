@@ -4,5 +4,5 @@ export const SITE = {
   email: 'keith@kmlsales.com',
   bookingUrl: 'https://app.reclaim.ai/m/keith-breeze-chat/flexible',
   tempoUrl: 'https://chromewebstore.google.com/detail/tempo-text-expansion-for/ikkihgbcngoonhcadbpaoadfefdecalc',
-  description: 'Revenue systems implementation for teams adding SDRs. KML builds the path from first touch to a booked AE meeting, then keeps it working every month.',
+  description: 'Revenue systems implementation for teams adding SDRs. We build the system that turns leads into revenue, then keep it working every month.',
 };
