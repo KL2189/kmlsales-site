@@ -5,7 +5,7 @@ import '../styles/motion.css';
 import { SITE } from '../config';
 interface Props { title?: string; description?: string; path?: string; type?: string; jsonld?: object; }
 const { title, description = SITE.description, type = 'website', jsonld } = Astro.props;
-const fullTitle = title ? `${title} | KML Sales` : 'KML Sales | Revenue systems implementation for teams adding SDRs';
+const fullTitle = title ? `${title} | KML Systems` : 'KML Systems | Revenue systems implementation for teams adding SDRs';
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const current = Astro.url.pathname.replace(/\/$/, '') || '/';
 const nav = [
@@ -15,7 +15,7 @@ const nav = [
   { href: '/contact', label: 'Contact' },
 ];
 const org = {
-  '@context': 'https://schema.org', '@type': 'ProfessionalService', name: 'KML Sales', url: 'https://kmlsales.com',
+  '@context': 'https://schema.org', '@type': 'ProfessionalService', name: 'KML Systems', url: 'https://kmlsales.com',
   email: SITE.email, description: SITE.description, logo: 'https://kmlsales.com/brand/kml-stacked-white.svg',
   founder: { '@type': 'Person', name: 'Keith' },
   areaServed: 'Worldwide',
@@ -32,13 +32,13 @@ const org = {
   <link rel="canonical" href={canonical} />
   <meta name="theme-color" content="#000000" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  <link rel="alternate" type="application/rss+xml" title="KML Sales Blog" href="/rss.xml" />
+  <link rel="alternate" type="application/rss+xml" title="KML Systems Blog" href="/rss.xml" />
   <meta property="og:type" content={type} />
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
   <meta property="og:image" content="https://kmlsales.com/og.png" />
-  <meta property="og:site_name" content="KML Sales" />
+  <meta property="og:site_name" content="KML Systems" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={fullTitle} />
   <meta name="twitter:description" content={description} />
@@ -50,7 +50,7 @@ const org = {
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header" id="top">
     <div class="wrap nav">
-      <a class="brand" href="/" aria-label="KML Sales home"><img src="/brand/kml-horizontal-white.svg" alt="KML Sales Fundamentals" width="181" height="46" /></a>
+      <a class="brand" href="/" aria-label="KML Systems home"><img src="/brand/kml-horizontal-white.svg" alt="KML Systems" width="181" height="46" /></a>
       <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 6h14M3 10h14M3 14h14"/></svg>
       </button>
@@ -66,7 +66,7 @@ const org = {
     <div class="wrap">
       <div class="foot-grid">
         <div>
-          <img src="/brand/kml-stacked-white.svg" alt="KML Sales Fundamentals" width="210" height="101" />
+          <img src="/brand/kml-stacked-white.svg" alt="KML Systems" width="210" height="101" />
           <p class="muted" style="max-width:34ch;margin-top:16px">Revenue systems implementation for teams adding SDRs.</p>
         </div>
         <div>
@@ -96,7 +96,7 @@ const org = {
           </ul>
         </div>
       </div>
-      <div class="foot-base"><span>© {new Date().getFullYear()} KML Sales</span><a href="#top" style="text-decoration:none">Back to top</a></div>
+      <div class="foot-base"><span>© {new Date().getFullYear()} KML Systems</span><a href="#top" style="text-decoration:none">Back to top</a></div>
     </div>
   </footer>
   <script is:inline>

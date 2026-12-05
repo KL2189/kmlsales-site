@@ -1,6 +1,6 @@
 # kmlsales.com
 
-Source for the KML Sales website, built with [Astro](https://astro.build).
+Source for the KML Systems website, built with [Astro](https://astro.build).
 
 ## Run locally
 
