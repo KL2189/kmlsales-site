@@ -1,6 +1,6 @@
 # kmlsales.com
 
-Source for the KML Sales website, built with [Astro](https://astro.build).
+Source for the KML Systems website, built with [Astro](https://astro.build).
 
 ## Run locally
 
@@ -60,7 +60,7 @@ The homepage uses a continuous black background, a CSS gradient centerpiece, and
 
 The process example shows the expected path and the recovery path when no contact is recorded. It is illustrative, not a live CRM integration.
 
-Approved logos and local Inter and Libre Baskerville fonts live in `public/`. Font licenses are included. The social share image is generated during the build.
+Approved KML Systems logos and the local Inter Tight font live in `public/`. Font licenses are included. The social share image is generated during the build.
 
 The copy targets B2B teams at any stage building or scaling an SDR team or switching on an AI SDR. Contact, newsletter, and app notification forms retain Netlify Forms integration. Local testing does not verify delivery through Netlify.
 

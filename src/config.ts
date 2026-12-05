@@ -1,5 +1,5 @@
 export const SITE = {
-  name: 'KML Sales',
+  name: 'KML Systems',
   tagline: 'Sales Fundamentals',
   email: 'keith@kmlsales.com',
   bookingUrl: 'https://app.reclaim.ai/m/keith-breeze-chat/flexible',
