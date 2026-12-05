@@ -1,0 +1,141 @@
+---
+import Base from '../layouts/Base.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { SITE } from '../config';
+---
+<Base title="Cost per meeting calculator" description="See what one booked meeting costs your SDR team today, and how many extra meetings it takes for the KML SDR System to pay for itself.">
+  <section class="page-hero grain band-black" style="padding-bottom:28px">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="wrap load-in">
+      <h1 class="display">What does one booked meeting cost you?</h1>
+      <p class="lede">Put in your SDR team’s real numbers. See your cost per meeting today, and how many extra meetings it takes for the KML SDR System to pay for itself.</p>
+    </div>
+  </section>
+
+  <section class="band band-black" style="padding-top:8px">
+    <div class="wrap cpm-grid">
+      <div class="panel cpm-inputs" aria-label="Your numbers">
+        <h2 class="h3">Your team</h2>
+        <div class="cpm-f"><label for="cpm-sdrs">SDRs on the team</label><div class="cpm-in"><input id="cpm-sdrs" inputmode="numeric" value="3" /></div></div>
+        <div class="cpm-f"><label for="cpm-cost">Cost per SDR a year<small>Base, commission, benefits and taxes</small></label><div class="cpm-in"><span>$</span><input id="cpm-cost" inputmode="numeric" value="100,000" /></div></div>
+        <div class="cpm-f"><label for="cpm-tools">Tools per SDR a month<small>Sequencer, data, dialer</small></label><div class="cpm-in"><span>$</span><input id="cpm-tools" inputmode="numeric" value="400" /></div></div>
+        <div class="cpm-f"><label for="cpm-mtgs">Meetings booked per SDR a month</label><div class="cpm-in"><input id="cpm-mtgs" inputmode="decimal" value="8" /></div></div>
+
+        <h2 class="h3 cpm-sub">What a meeting is worth</h2>
+        <div class="cpm-f"><label for="cpm-deal">Average first-year deal</label><div class="cpm-in"><span>$</span><input id="cpm-deal" inputmode="numeric" value="30,000" /></div></div>
+        <div class="cpm-f"><label for="cpm-close">Meetings that become closed deals</label><div class="cpm-in"><input id="cpm-close" inputmode="decimal" value="10" /><span>%</span></div></div>
+
+        <h2 class="h3 cpm-sub">KML plan</h2>
+        <div class="cpm-seg" role="group" aria-label="KML plan">
+          <button type="button" id="cpm-p-sys" aria-pressed="true">SDR System<br />$7,500/mo</button>
+          <button type="button" id="cpm-p-coach" aria-pressed="false">System + coaching<br />$12,000/mo</button>
+        </div>
+        <button type="button" class="cpm-reset" id="cpm-reset">Reset to sample numbers</button>
+      </div>
+
+      <div class="cpm-result" aria-live="polite">
+        <div class="cpm-big">
+          <div><span>Cost per meeting today</span><div class="cpm-n" id="cpm-now">$0</div></div>
+          <div><span>Meetings a month today</span><div class="cpm-n" id="cpm-m">0</div></div>
+        </div>
+        <p class="cpm-be" id="cpm-be"></p>
+        <div id="cpm-bars"></div>
+        <table class="cpm-math" id="cpm-math"></table>
+        <p class="cpm-note">The three cases are what-ifs, not promises. Setup is $7,500 one time and isn’t in the monthly math. Sample numbers shown. Change them to yours.</p>
+        <div class="cpm-cta">
+          <a class="btn btn-sm cpm-btn" href={SITE.bookingUrl} target="_blank" rel="noopener" data-cta="calculator">Book a call with Keith</a>
+          <span>Bring this number and we’ll check it together.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CtaBand title="Know your cost per meeting before you hire again." body="We’ll trace one lead from first touch to booked meeting and show where the cost goes." />
+
+  <style is:global>
+    .cpm-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px;align-items:start}
+    @media(max-width:860px){.cpm-grid{grid-template-columns:minmax(0,1fr)}.cpm-result{order:-1}}
+    .cpm-inputs h2{margin-bottom:10px}
+    .cpm-sub{margin-top:22px}
+    .cpm-f{display:grid;grid-template-columns:minmax(0,1fr) 9.5em;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+    .cpm-f label{font-size:15px}
+    .cpm-f small{display:block;color:var(--text-soft);font-size:13px}
+    .cpm-in{display:flex;align-items:center;border:1.5px solid #8a8a8a;border-radius:10px;background:#0d0d0d;height:44px;padding:0 10px}
+    .cpm-in span{color:var(--text-soft);font-size:15px;white-space:nowrap}
+    .cpm-in input{border:0;outline:0;background:transparent;color:#fff;font:500 16px var(--sans);width:100%;text-align:right;font-variant-numeric:tabular-nums}
+    .cpm-in:focus-within{border-color:#fff}
+    .cpm-seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .cpm-seg button{min-height:48px;border:1.5px solid #8a8a8a;border-radius:10px;background:transparent;color:#fff;font:500 14px var(--sans);cursor:pointer;padding:6px 8px}
+    .cpm-seg button[aria-pressed=true]{background:#fff;color:#000;border-color:#fff}
+    .cpm-reset{margin-top:10px;background:none;border:0;color:var(--text-soft);font:14px var(--sans);text-decoration:underline;cursor:pointer;min-height:44px;padding:0}
+    .cpm-result{background:#fff;color:#000;border-radius:var(--r-lg);padding:24px 26px 26px;position:sticky;top:88px}
+    @media(max-width:860px){.cpm-result{position:static}}
+    .cpm-big{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;border-bottom:1px solid #e5e5e5;padding-bottom:16px}
+    .cpm-big span{display:block;font-size:14px;color:#3a3a3a}
+    .cpm-n{font-family:var(--serif);font-size:clamp(38px,6vw,64px);line-height:1.05;letter-spacing:-.02em;white-space:nowrap}
+    .cpm-be{margin:16px 0 8px;font-size:17px;line-height:1.5}
+    .cpm-be b{font-weight:600}
+    .cpm-bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 5.5em;gap:10px;align-items:center;padding:7px 0;font-size:14px}
+    .cpm-bar small{display:block;color:#3a3a3a;font-size:13px}
+    .cpm-t{height:22px;background:#e5e5e5;border-radius:4px;overflow:hidden}
+    .cpm-t i{display:block;height:100%;background:#000;border-radius:4px;transition:width .35s ease}
+    .cpm-bar.today .cpm-t i{background:#8a8a8a}
+    .cpm-v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+    .cpm-math{width:100%;border-collapse:collapse;margin-top:14px;border-top:1px solid #e5e5e5;font-size:14px}
+    .cpm-math td{padding:6px 0;color:#3a3a3a}
+    .cpm-math td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;color:#000}
+    .cpm-note{font-size:13px;color:#3a3a3a;margin:12px 0 0}
+    .cpm-cta{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-top:18px}
+    .cpm-btn{background:#000;color:#fff}
+    .cpm-cta span{font-size:13px;color:#3a3a3a}
+    @media (prefers-reduced-motion:reduce){.cpm-t i{transition:none}}
+  </style>
+
+  <script is:inline>
+    (function () {
+      var $ = function (id) { return document.getElementById('cpm-' + id); };
+      var ids = ['sdrs', 'cost', 'tools', 'mtgs', 'deal', 'close'];
+      var sample = { sdrs: '3', cost: '100,000', tools: '400', mtgs: '8', deal: '30,000', close: '10' };
+      var cases = [['Conservative', 0.15], ['Expected', 0.3], ['Optimistic', 0.5]];
+      var plan = 7500;
+      var num = function (v) { var n = parseFloat(String(v).replace(/[^0-9.]/g, '')); return isFinite(n) ? n : 0; };
+      var usd = function (n) { return '$' + Math.round(n).toLocaleString('en-US'); };
+      var one = function (n) { return (Math.round(n * 10) / 10).toLocaleString('en-US'); };
+      function save() { try { var s = { plan: plan }; ids.forEach(function (i) { s[i] = $(i).value; }); localStorage.setItem('kml-cpm', JSON.stringify(s)); } catch (e) {} }
+      function load() { try { var s = JSON.parse(localStorage.getItem('kml-cpm') || 'null'); if (!s) return; ids.forEach(function (i) { if (s[i] != null) $(i).value = s[i]; }); if (s.plan) plan = s.plan; } catch (e) {} }
+      function setPlan(p) { plan = p; $('p-sys').setAttribute('aria-pressed', String(p === 7500)); $('p-coach').setAttribute('aria-pressed', String(p === 12000)); }
+      function calc() {
+        var sdrs = num($('sdrs').value), cost = num($('cost').value), tools = num($('tools').value), mtgs = num($('mtgs').value);
+        var deal = num($('deal').value), close = num($('close').value) / 100;
+        var team = sdrs * cost / 12 + sdrs * tools, m = sdrs * mtgs, cpm = m > 0 ? team / m : 0, worth = deal * close;
+        $('now').textContent = m > 0 ? usd(cpm) : '—';
+        $('m').textContent = one(m);
+        var be;
+        if (m > 0) {
+          var beM = plan / cpm;
+          be = 'The plan keeps your cost per meeting flat at <b>' + one(beM) + ' more meetings a month</b>, about ' + one(sdrs > 0 ? beM / sdrs : 0) + ' per SDR.';
+          if (worth > 0) be += ' It pays for itself in revenue at <b>' + one(plan / worth) + ' more meetings</b>, since each meeting is worth about ' + usd(worth) + '.';
+        } else be = 'Add meetings booked per SDR to see your numbers.';
+        $('be').innerHTML = be;
+        var rows = [['Today', m, team, 'today']].concat(cases.map(function (c) { return [c[0] + ' +' + Math.round(c[1] * 100) + '%', m * (1 + c[1]), team + plan, '']; }));
+        var max = Math.max.apply(null, rows.map(function (r) { return r[1] > 0 ? r[2] / r[1] : 0; }).concat([1]));
+        $('bars').innerHTML = rows.map(function (r) {
+          var v = r[1] > 0 ? r[2] / r[1] : 0;
+          return '<div class="cpm-bar ' + r[3] + '"><div>' + r[0] + '<small>' + one(r[1]) + ' meetings</small></div><div class="cpm-t"><i style="width:' + (v / max * 100).toFixed(1) + '%"></i></div><div class="cpm-v">' + (r[1] > 0 ? usd(v) : '—') + '</div></div>';
+        }).join('');
+        var lines = [['SDR pay a month', usd(sdrs * cost / 12)], ['Tools a month', usd(sdrs * tools)], ['KML plan a month', usd(plan)]];
+        if (worth > 0) lines.push(['Revenue from expected extra meetings', usd(m * cases[1][1] * worth) + '/mo']);
+        $('math').innerHTML = lines.map(function (l) { return '<tr><td>' + l[0] + '</td><td>' + l[1] + '</td></tr>'; }).join('');
+        save();
+      }
+      ids.forEach(function (i) {
+        $(i).addEventListener('input', calc);
+        $(i).addEventListener('blur', function () { if (['cost', 'tools', 'deal'].indexOf(i) > -1) $(i).value = num($(i).value).toLocaleString('en-US'); });
+      });
+      $('p-sys').addEventListener('click', function () { setPlan(7500); calc(); });
+      $('p-coach').addEventListener('click', function () { setPlan(12000); calc(); });
+      $('reset').addEventListener('click', function () { ids.forEach(function (i) { $(i).value = sample[i]; }); setPlan(7500); calc(); });
+      load(); setPlan(plan); calc();
+    })();
+  </script>
+</Base>
