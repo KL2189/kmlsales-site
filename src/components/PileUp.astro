@@ -1,5 +1,5 @@
 ---
-// Left: manual steps fall and pile up. Right: the written workflow, three clean steps.
+// Left: manual steps fall and pile up. Right: the written process, three clean steps.
 // x = left edge (% of panel width), y = bottom offset (px), r = resting rotation (deg).
 const mess = [
   { t: 'Demo request lands', x: 30, y: 0, r: 0 },
@@ -28,7 +28,7 @@ const clean = ['A lead comes in', 'The system routes and drafts it', 'A rep appr
       </div>
       <div class="pile-side pile-clean">
         <h3>With a written process</h3>
-        <ol class="clean-stack" aria-label="Steps with a written workflow">
+        <ol class="clean-stack" aria-label="Steps with a written process">
           {clean.map((c, i) => <li class="pill" style={`--i:${i}`}><span class="pill-n">{i + 1}</span>{c}</li>)}
         </ol>
       </div>

@@ -5,7 +5,7 @@ import '../styles/motion.css';
 import { SITE } from '../config';
 interface Props { title?: string; description?: string; path?: string; type?: string; jsonld?: object; }
 const { title, description = SITE.description, type = 'website', jsonld } = Astro.props;
-const fullTitle = title ? `${title} | KML Systems` : 'KML Systems | Revenue systems implementation for teams adding SDRs';
+const fullTitle = title ? `${title} | KML Systems` : 'KML Systems | Revenue systems implementation';
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const current = Astro.url.pathname.replace(/\/$/, '') || '/';
 const nav = [
@@ -67,7 +67,7 @@ const org = {
       <div class="foot-grid">
         <div>
           <img src="/brand/kml-systems-stacked-white.svg" alt="KML Systems" width="200" height="80" />
-          <p class="muted" style="max-width:34ch;margin-top:16px">Revenue systems implementation for teams adding SDRs.</p>
+          <p class="muted" style="max-width:34ch;margin-top:16px">Revenue systems implementation. We build the system that turns leads into revenue.</p>
         </div>
         <div>
           <h4>Site</h4>
