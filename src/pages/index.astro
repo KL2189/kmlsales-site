@@ -16,9 +16,9 @@ const posts = (await getCollection('blog')).sort((a,b) => b.data.date.valueOf() 
     <div class="wrap hero-copy">
       <p class="eyebrow">Revenue systems implementation</p>
       <h1 id="hero-title">Your best rep books meetings every week.<br class="desktop-break" /> The rest of the team doesn’t.</h1>
-      <p class="hero-description">Nobody can say why, so what works never gets copied across the team. We write down how your team sells and build it into the tools you already use. That includes every path a lead can take, so when sales struggle, you know which step to fix.</p>
+      <p class="hero-description">Nobody can say why. We get your whole team selling like your best rep. We write down how your best reps sell and build it into the tools your team already uses, so when sales struggle, you know which step to fix.</p>
       <div class="cta-row"><a class="btn btn-signal" href={SITE.bookingUrl} target="_blank" rel="noopener">Book a 30-minute call <span aria-hidden="true">↗</span></a><a class="btn btn-ghost" href="#example">Explore a process <span aria-hidden="true">↓</span></a></div>
-      <p class="scope-note">Led by Keith, who has built SDR teams from scratch at Series B companies.</p>
+      <p class="scope-note">Led by Keith, who has built SDR teams from scratch at early stage companies and led teams with managers of their own.</p>
     </div>
     <div class="signal-scene" data-signal>
       <div class="signal-art" aria-hidden="true"><div class="signal-grid"></div><div class="signal-atmosphere"></div><div class="signal-orbit"><div class="orbit-light"></div><div class="orbit-core"></div></div><div class="signal-beam beam-left"></div><div class="signal-beam beam-right"></div><div class="signal-center"><span class="center-dot"></span><span>A clear next step</span></div></div>
@@ -52,7 +52,7 @@ const posts = (await getCollection('blog')).sort((a,b) => b.data.date.valueOf() 
     </div></div>
     <div class="other-services"><p class="eyebrow">Every month after setup</p><div>{services.slice(1).map(s=><a href={`/services#${s.slug}`}><span>{s.name}</span><span aria-hidden="true">↗</span></a>)}</div></div>
   </div></section>
-  <section class="band" id="about"><div class="wrap about-grid"><div><p class="eyebrow">Meet Keith</p><h2 class="h2">Built by someone<br />who has built SDR teams.</h2></div><div><p class="about-copy">I’ve built SDR teams from scratch at Series B companies.</p><p class="muted">In month one, we write down how your team sells, from first touch to a booked AE meeting, and build it into the tools you already use. Then we keep it current as you hire.</p><a class="text-link" href="/apps">See Tempo, a tool we built for reps <span aria-hidden="true">↗</span></a></div></div></section>
+  <section class="band" id="about"><div class="wrap about-grid"><div><p class="eyebrow">Meet Keith</p><h2 class="h2">Built by someone<br />who has built SDR teams.</h2></div><div><p class="about-copy">I’ve built SDR teams from scratch at early stage companies and led teams with managers of their own.</p><p class="muted">In month one, we write down how your best reps sell, from first touch to a booked AE meeting, and build it into the tools your team already uses. Then we keep it current as you hire.</p><a class="text-link" href="/apps">See Tempo, a tool we built for reps <span aria-hidden="true">↗</span></a></div></div></section>
   <section class="band" id="blog"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">From the blog</p><h2 class="h2">How we think about the work.</h2></div><a href="/blog" class="text-link">All posts <span aria-hidden="true">↗</span></a></div><div class="posts">{posts.map(p=><a class="post-row" href={`/blog/${p.id}`}><span class="muted">{p.data.readMinutes ?? 5} min read</span><div><h3>{p.data.title}</h3><p>{p.data.description}</p></div><span aria-hidden="true">↗</span></a>)}</div></div></section>
   <CtaBand />
   <script>

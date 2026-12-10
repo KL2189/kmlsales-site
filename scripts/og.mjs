@@ -17,7 +17,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" v
 </defs>
 <rect width="1200" height="630" fill="#000"/><rect width="1200" height="630" fill="url(#c)"/><rect width="1200" height="630" fill="url(#a)"/><rect width="1200" height="630" fill="url(#b)"/>
 <g transform="translate(80 56) scale(.8)">${logo}</g>
-${line(270, 'We write down how your team sells')}${line(348, 'and build it into the tools')}${line(426, 'you already use.')}
+${line(300, 'Get your whole team selling')}${line(378, 'like your best rep.')}
 <rect x="80" y="510" width="120" height="4" rx="2" fill="url(#s)"/>
 <text x="80" y="566" font-family="Inter Tight" font-weight="600" font-size="26" fill="#bdbdbd">Revenue systems implementation.  kmlsales.com</text>
 </svg>`;
