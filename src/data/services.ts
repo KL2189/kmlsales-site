@@ -23,7 +23,7 @@ export const services = [
     problem: 'Your process works the week it launches. Then new reps start, and your AI tools pick up habits nobody approved.',
     outcomes: [
       'Each week we read your pipeline, find where leads stall, and change that step in your tools',
-      'Sequences and lead routing fixed as soon as a number slips',
+      'Sequences and lead routing fixed as soon as a number drops',
       'Messaging and AI rules updated in your tools as you learn what books meetings',
       'A one-page monthly change log for your CEO on what changed in the system',
     ],
