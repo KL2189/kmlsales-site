@@ -47,7 +47,7 @@ The rep gets most of the day back for real conversations with buyers.
 
 Assist only works if the review is real.
 
-If approving a draft is one click with no friction, it'll get approved without being read.
+If approving a draft is one click and no thought, it'll get approved without being read.
 
 ## Move the line on purpose
 

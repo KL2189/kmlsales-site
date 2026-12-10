@@ -4,5 +4,5 @@ export const SITE = {
   email: 'keith@kmlsales.com',
   bookingUrl: 'https://app.reclaim.ai/m/keith-breeze-chat/flexible',
   tempoUrl: 'https://chromewebstore.google.com/detail/tempo-text-expansion-for/ikkihgbcngoonhcadbpaoadfefdecalc',
-  description: 'Revenue systems implementation. We build the system that turns leads into revenue, in the tools your team already uses, and keep it working.',
+  description: 'Revenue systems implementation. We write down how your team sells and build it into the tools you already use, so every rep runs the same playbook.',
 };
