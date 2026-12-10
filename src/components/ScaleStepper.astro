@@ -9,14 +9,14 @@ const scatter = Array.from({ length: 30 }, () => {
 const grid = Array.from({ length: 30 }, (_, i) => ({ x: 39 + (i % 10) * 31.3, y: 112 + Math.floor(i / 10) * 44 }));
 const steps = [
   { n: 3, memory: 'The founder answers every question, and it works.', base: 'The system is built while the team is small enough to test it.' },
-  { n: 8, memory: 'Reps start asking each other instead. Three versions of the pitch go out the same week.', base: 'New reps ramp on the built system, and the founder stops being the help desk.' },
+  { n: 8, memory: 'Reps start asking each other instead. Three versions of the pitch go out the same week.', base: 'New reps ramp on the written process, and the founder stops answering every question.' },
   { n: 15, memory: 'Leads sit untouched while reps sort out who owns them. Your AI tools copy whichever version they find.', base: 'Routing rules assign every lead, and AI drafts from the same messaging reps use.' },
   { n: 30, memory: 'Pipeline misses, and nobody can say which step broke. Fixing it now means retraining everyone.', base: 'The weekly report shows which number to fix. Rep 30 runs the same process as rep 3.' },
 ];
 ---
 <section class="band scale-section" id="scale" aria-labelledby="scale-title">
   <div class="wrap">
-    <div class="section-heading"><div><p class="eyebrow">What changes as you hire</p><h2 class="h2" id="scale-title">Every rep you add multiplies the process you have.</h2></div><p class="muted">Get it right while the team is small, and every new hire ramps on something that works.</p></div>
+    <div class="section-heading"><div><p class="eyebrow">What changes as you hire</p><h2 class="h2" id="scale-title">Every rep you add copies the process you have, good or bad.</h2></div><p class="muted">Get it right while the team is small, and every new hire ramps on something that works.</p></div>
 
     <div class="scale" data-scale style="--n:3">
       <div class="scale-steps" role="tablist" aria-label="Team size">
@@ -26,7 +26,7 @@ const steps = [
 
       <div class="scale-panels">
         <div class="scale-panel scale-memory">
-          <p class="scale-label">Built on memory</p>
+          <p class="scale-label">Without a written process</p>
           <svg viewBox="0 0 360 240" aria-hidden="true">
             <g class="tangle">{scatter.map((d, i) => <line x1="180" y1="124" x2={d.x} y2={d.y} data-k={i + 1} />)}</g>
             <g class="cross">{scatter.slice(0, 29).map((d, i) => <line x1={d.x} y1={d.y} x2={scatter[(i * 7 + 3) % 30].x} y2={scatter[(i * 7 + 3) % 30].y} data-k={Math.max(i + 1, ((i * 7 + 3) % 30) + 1)} />)}</g>
@@ -37,7 +37,7 @@ const steps = [
           {steps.map((s, i) => <p class="scale-copy" data-i={i} hidden={i !== 0}>{s.memory}</p>)}
         </div>
         <div class="scale-panel scale-base">
-          <p class="scale-label">Built on a foundation</p>
+          <p class="scale-label">With a written process</p>
           <svg viewBox="0 0 360 240" aria-hidden="true">
             <rect class="pb" x="30" y="30" width="300" height="34" rx="8" />
             <text class="pb-t" x="180" y="52" text-anchor="middle">The built system that runs the process</text>

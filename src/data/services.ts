@@ -23,7 +23,7 @@ export const services = [
     problem: 'Your process works the week it launches. Then new reps start, and your AI tools pick up habits nobody approved.',
     outcomes: [
       'Each week we read your pipeline, find where leads stall, and change that step in your tools',
-      'Sequences and lead routing fixed as soon as a number slips',
+      'Sequences and lead routing fixed as soon as a number drops',
       'Messaging and AI rules updated in your tools as you learn what books meetings',
       'A one-page monthly change log for your CEO on what changed in the system',
     ],
@@ -34,7 +34,7 @@ export const services = [
     tag: 'As you scale',
     name: 'Growth retainer',
     short: 'Everything in the Revenue systems retainer, plus help hiring, ramping and leading a bigger team.',
-    problem: 'You’re adding SDRs faster than anyone can train them. Each new hire learns from whoever sits closest, and the process splinters.',
+    problem: 'You’re adding SDRs faster than anyone can train them. Each new hire learns from whoever sits closest, and every rep ends up with a different version of the process.',
     outcomes: [
       'Hiring scorecards built into your tools, and a ramp plan built for each new SDR',
       'Each new SDR set up in your tools, with territory and messaging loaded before day one',
